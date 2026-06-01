@@ -1,0 +1,11 @@
+.post {
+  box-shadow: 0 0 10px 6px #a9a9a9;
+  padding: 20px;
+  border-radius: 5px;
+  margin: 10px 0;
+ 
+}
+
+.post h2{
+    color : white;
+}
